@@ -1,3 +1,9 @@
+# Sandbox app for tax brackets
+https://bean-counter.github.io/bean-counter/
+
+# Spreadsheet for sandboxing
+https://docs.google.com/spreadsheets/d/1f7JgqCvfd9kuvMXRupJ1lvh-WSTH3A8mEpnh2ApiHtE/edit#gid=0
+
 # Canadian Revenue Agency (CRA)
 ## Federal and Provincial Taxes for 2018
 https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/canadian-income-tax-rates-individuals-current-previous-years.html?wbdisable=true
