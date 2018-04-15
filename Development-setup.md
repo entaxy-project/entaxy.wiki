@@ -18,4 +18,6 @@ yarn start
 yarn test
 ```
 
+## Editor configuration
 
+See http://editorconfig.org
