@@ -1,6 +1,6 @@
 # Sandbox 
 ## App for tax brackets
-https://bean-counter.github.io/bean-counter/
+https://entaxy-project.github.io/entaxy/
 
 ## Spreadsheet for number inputs
 https://docs.google.com/spreadsheets/d/1f7JgqCvfd9kuvMXRupJ1lvh-WSTH3A8mEpnh2ApiHtE/edit#gid=0
