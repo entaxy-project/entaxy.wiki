@@ -12,10 +12,18 @@ A browser window will open up automatically
 yarn start
 ```
 
-## Running tests
-
+## Tests
+Run one of these
 ```
 yarn test
+yarn test:watch
+yarn test:coverage
+```
+
+## Lint
+So that we don't have to keep talking about code style anymore.
+```
+yarn lint
 ```
 
 ## Editor configuration
