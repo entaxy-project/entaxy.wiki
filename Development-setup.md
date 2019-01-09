@@ -31,12 +31,12 @@ npm run test:coverage # single run with coverage
 npm run test:watch # interactive tests + coverage
 ```
 
-### Lint
+## Lint
 So that we don't have to keep talking about code style anymore.
 ```
 npm run lint
 ```
 
-### Editor configuration
+## Editor configuration
 
 See http://editorconfig.org
