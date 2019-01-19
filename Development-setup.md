@@ -1,5 +1,8 @@
 ## Running the build on your local machine
 
+node version: `v10.5.0`
+npm version: `6.4.1`
+
 ### First time setup
 
 1. Make sure `npm` is installed: https://www.npmjs.com/get-npm
