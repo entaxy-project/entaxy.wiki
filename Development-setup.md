@@ -22,7 +22,7 @@ npm start
 ```
 2. Open http://localhost:3000/
 
-## Enable CORS on localhost 
+### Enable CORS on localhost 
 Blockstack login will NOT work unless CORS is enabled on localhost. Browsers block this by default so
 in order to make this work locally you can install a browser extension to override this setting
 
