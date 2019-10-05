@@ -25,7 +25,6 @@ npm start
 ***
 
 ## Running tests
-Use one of these
 ```sh
 npm run test # interactive tests + coverage
 ```
