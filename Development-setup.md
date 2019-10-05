@@ -1,7 +1,7 @@
 ## Running the build on your local machine
 
-node version: `v10.5.0`
-npm version: `6.4.1`
+node version: `v12.11.1`
+npm version: `6.11.3`
 
 ### First time setup
 
