@@ -27,9 +27,7 @@ npm start
 ## Running tests
 Use one of these
 ```sh
-npm run test  # single run no coverage
-npm run test:coverage # single run with coverage
-npm run test:watch # interactive tests + coverage
+npm run test # interactive tests + coverage
 ```
 
 ## Lint
